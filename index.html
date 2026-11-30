@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chautari · The Anatomy of Our Plates</title>
+<meta name="description" content="Chautari — Nepali Fusion Kitchen, Welshpool. What's really on your plate? The anatomy of six dishes.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@400;500;600&family=Noto+Serif+Devanagari:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#3a2318;--bg2:#2a1710;--gold:#f2b632;--gold2:#c98b1a;--cream:#f6ead8;--muted:#c9b69a;--ease:cubic-bezier(.22,.8,.2,1);
+  --display:'Cormorant Garamond',Georgia,serif;--ui:'Jost',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg2);color:var(--cream);font-family:var(--ui);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+header{position:fixed;inset:0 0 auto;z-index:20;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:12px 4vw;background:linear-gradient(#1c0f0acc,transparent);transition:transform .5s var(--ease)}
+header.hide{transform:translateY(-100%)}
+nav{display:flex;gap:2.2rem;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;font-weight:500}
+nav.r{justify-content:flex-end}
+nav a{opacity:.85;transition:.3s;padding:.4rem 0}nav a:hover{opacity:1;color:var(--gold)}
+.mark{height:58px;display:block}
+
+/* hero */
+.hero{position:relative;height:100svh;min-height:560px;overflow:hidden;display:grid;place-items:center;text-align:center;background:#3a2316}
+.hero video{position:absolute;left:50%;top:44%;width:min(84svh,160vw);height:min(84svh,160vw);transform:translate(-50%,-50%);
+  -webkit-mask-image:linear-gradient(to right,transparent,#000 14%,#000 86%,transparent),linear-gradient(to bottom,transparent,#000 14%,#000 86%,transparent);-webkit-mask-composite:source-in;
+  mask-image:linear-gradient(to right,transparent,#000 14%,#000 86%,transparent),linear-gradient(to bottom,transparent,#000 14%,#000 86%,transparent);mask-composite:intersect}
+.frame{position:absolute;inset:3.5vh 2.5vw;border:1px solid #c9a24d55;pointer-events:none}
+.frame::before,.frame::after{content:"";position:absolute;width:34px;height:34px;border:2px solid #c9a24d}
+.frame::before{top:-6px;left:-6px;border-right:0;border-bottom:0}.frame::after{bottom:-6px;right:-6px;border-left:0;border-top:0}
+.hero .tag{position:absolute;left:0;right:0;bottom:6vh;padding:0 6vw}
+.hero h1{font-family:var(--display);font-weight:700;font-size:clamp(1.8rem,4.2vw,3rem);line-height:1.05;text-shadow:0 2px 24px #000a}
+.hero p{font-family:var(--display);font-style:italic;color:var(--muted);font-size:clamp(1.1rem,2.4vw,1.5rem);margin-top:.4rem;text-shadow:0 2px 16px #000a}
+.cta{display:inline-block;margin-top:1.4rem;padding:.95rem 2.4rem;border:1px solid var(--gold);color:var(--gold);letter-spacing:.24em;font-size:.72rem;text-transform:uppercase;transition:.35s;background:#1a0d0866}
+.cta:hover{background:var(--gold);color:#2a1710}
+.eyebrow{font-size:.66rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:.8rem}
+
+/* anatomy player (the reel) */
+.anat{min-height:100svh;padding:92px 4vw 40px;display:flex;flex-direction:column;align-items:center;position:relative;overflow:hidden;
+  background:radial-gradient(ellipse 60% 40% at 78% 4%,#f2b63255,transparent 70%),radial-gradient(ellipse 50% 40% at 20% 0%,#f2b63233,transparent 70%),linear-gradient(#24120b,#4a2a18 45%,#3a1f12 70%,#1d0f09)}
+.anat::before{content:"";position:absolute;inset:34% -10% 0;background:repeating-linear-gradient(94deg,#0000 0 38px,#00000022 38px 40px),radial-gradient(ellipse at 50% 30%,#8a5230,#4a2a18 70%);opacity:.55;pointer-events:none;mask-image:linear-gradient(transparent,#000 30%);-webkit-mask-image:linear-gradient(transparent,#000 30%)}
+.anat>*{position:relative}
+.anat .handle{font-size:.62rem;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+.card{margin-top:1rem;width:min(420px,92vw);padding:.8rem 1.1rem;border:1px solid #f6ead833;border-radius:10px;background:#1c0f0acc;backdrop-filter:blur(6px);min-height:4.6rem}
+.card h2{font-family:var(--ui);font-weight:500;font-size:1rem;letter-spacing:.06em;text-transform:uppercase}
+.card .pr{margin-top:.35rem;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase}
+.card .pr i{font-style:normal;margin:0 .45rem;opacity:.5}
+.card .pr b{font-weight:500;color:var(--muted)}
+.stage{position:relative;width:min(560px,92vw);aspect-ratio:1;margin-top:.6rem}
+.card{min-height:0}
+@media(min-width:900px){
+  .anat{padding-top:84px;padding-bottom:20px;justify-content:center}
+  .stage{width:min(620px,calc(100svh - 330px));min-width:360px}
+  .plate{inset:12%}
+  .player{display:grid;grid-template-columns:auto auto auto;gap:0 1.4rem;align-items:center;margin-top:.8rem}
+  .player .emb{width:48px;padding:4px}
+  .player h3{margin:0;font-size:1.3rem}
+  .bar{grid-column:1/-1;margin-top:.7rem}
+}
+.plate{position:absolute;inset:7%;border-radius:50%;overflow:hidden;box-shadow:0 30px 60px #000a,0 0 0 10px #1a0f0b,0 0 0 12px #c9a24d55;background:#16100c}
+.plate img{width:100%;height:100%;object-fit:cover;transition:opacity .45s,transform 1.2s var(--ease)}
+.stage.swap .plate img{opacity:0;transform:scale(1.08) rotate(-6deg)}
+.stage svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible;transition:opacity .4s .25s}
+.stage line{stroke:#f6ead8aa;stroke-width:1;vector-effect:non-scaling-stroke}
+.stage circle{fill:var(--gold);stroke:#1a0f0b;stroke-width:1.5;vector-effect:non-scaling-stroke}
+.co{position:absolute;max-width:34%;padding:.35rem .6rem;border:1px solid #f6ead822;border-radius:6px;background:#1c0f0ad9;font-family:var(--display);font-size:clamp(.85rem,2.6vw,1.05rem);line-height:1.15;transition:opacity .4s .25s;transform:translateY(-50%)}
+.co small{display:block;font-family:var(--ui);font-size:.5rem;letter-spacing:.2em;color:var(--gold);margin-bottom:.15rem}
+.co em{display:block;font-size:.8em;color:var(--muted)}
+.co.L{left:0}.co.R{right:0;text-align:right}
+.stage.swap .co,.stage.swap svg{opacity:0}
+.count{margin-top:.6rem;font-size:.6rem;letter-spacing:.3em;text-transform:uppercase;padding:.4rem .9rem;border:1px solid #f6ead833;border-radius:99px;background:#1c0f0a99}
+.player{margin-top:1.2rem;text-align:center}
+.player .emb{width:78px;height:auto;display:block;margin:0 auto;border:1px solid #f2b63266;border-radius:10px;padding:6px;background:#1c0f0a88}
+.player h3{font-family:var(--display);font-weight:600;letter-spacing:.14em;font-size:1.6rem;color:var(--gold);margin:.3rem 0 .6rem;text-shadow:0 0 18px #f2b63288}
+.ctl{display:flex;gap:1rem;justify-content:center;align-items:center}
+.ctl button{width:44px;height:44px;border:1px solid #f2b63299;border-radius:50%;display:grid;place-items:center;color:var(--gold);background:#1c0f0a88;transition:.3s}
+.ctl button:hover{background:var(--gold);color:#2a1710}
+.ctl #pp{width:54px;height:54px;box-shadow:0 0 20px #f2b63255}
+.bar{width:min(220px,60vw);height:2px;margin:.9rem auto 0;background:#f6ead822;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--gold);width:0}
+.bar.run i{animation:fill var(--dur,5s) linear forwards}
+@keyframes fill{to{width:100%}}
+
+/* menu */
+.menu{padding:14vh 6vw 8vh;background:linear-gradient(#1d110c,#2a1710)}
+.menu h2,.about h2,.end h2{font-family:var(--display);font-weight:600;font-size:clamp(2rem,5vw,3.4rem);color:var(--gold);text-align:center}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;justify-content:center;margin:1.6rem 0 2.2rem}
+.chip{padding:.4rem 1rem;border:1px solid #f2b63244;border-radius:99px;font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);transition:.3s}
+.chip:hover{color:var(--gold)}.chip.on{background:var(--gold);color:#2a1710;border-color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.4rem;max-width:1200px;margin:auto}
+.grid article{background:#00000030;border:1px solid #c9a24d33;padding:1.4rem 1.2rem;text-align:center}
+.grid img{width:170px;height:170px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 5px #1a0f0b,0 0 0 6px #c9a24d55}
+.grid h3{font-family:var(--display);font-size:1.6rem;margin-top:1.1rem}
+.ne{font-family:'Noto Serif Devanagari',var(--display);color:var(--muted);font-size:.95rem;min-height:1.3em}
+.price{color:var(--gold);letter-spacing:.12em;font-size:.85rem;margin:.5rem 0}
+.price b{font-weight:500;color:var(--muted);font-size:.66rem;margin-right:.3rem}.price i{font-style:normal;margin:0 .5rem;color:#f2b63266}
+.grid p{color:var(--muted);font-size:.92rem;line-height:1.55}
+.lists{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:3rem;max-width:960px;margin:6rem auto 0}
+.lists h4{font-family:var(--display);font-size:1.6rem;color:var(--gold);font-weight:600;padding-bottom:.6rem;border-bottom:1px solid #c9a24d55;margin-bottom:.4rem}
+.lists div div{display:flex;justify-content:space-between;gap:1rem;padding:.65rem 0;border-bottom:1px solid #c9a24d22}
+.lists div div span:last-child{color:var(--gold)}
+.note{text-align:center;margin-top:3rem;font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+
+.about{padding:16vh 6vw;background:var(--bg);text-align:center}
+.about p{max-width:640px;margin:1.4rem auto 0;line-height:1.8;color:var(--muted);font-size:1.05rem}
+.rule{width:min(360px,60vw);height:1px;margin:2rem auto 0;background:linear-gradient(90deg,transparent,#c9a24d,transparent)}
+
+/* end card */
+.end{min-height:100svh;display:grid;place-items:center;text-align:center;padding:12vh 6vw;position:relative;overflow:hidden;background:#1a0d08}
+.end::before{content:"";position:absolute;inset:-30%;background:radial-gradient(circle at 30% 60%,#f2b63244,transparent 32%),radial-gradient(circle at 72% 45%,#c9531a55,transparent 36%);filter:blur(28px);animation:ember 14s ease-in-out infinite alternate}
+@keyframes ember{to{transform:translate(6%,-5%) scale(1.15) rotate(6deg)}}
+.end>div{position:relative}
+.end img{height:84px}
+.end .small{font-size:.58rem;letter-spacing:.25em;text-transform:uppercase;color:var(--muted);margin-top:.3rem}
+.end h2{color:var(--cream);margin-top:1.6rem;font-size:clamp(2.2rem,6vw,4rem)}
+.end h2 em{display:block;color:var(--gold)}
+.end address{font-style:normal;margin-top:1.8rem}
+.end .hrs{white-space:pre-line;color:var(--muted);font-size:.9rem;line-height:1.8}
+.svc{margin-top:1.2rem;font-size:.68rem;letter-spacing:.22em;text-transform:uppercase}
+.pill{display:inline-block;margin-top:1.4rem;padding:.85rem 2.2rem;border-radius:99px;background:var(--gold);color:#2a1710;font-weight:600;letter-spacing:.16em;font-size:.75rem;text-transform:uppercase;transition:.3s}
+.pill:hover{background:var(--cream)}
+.ph{margin-top:1.2rem;font-size:.9rem;letter-spacing:.08em}
+footer{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:2rem 4vw;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);background:#120a06}
+
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s,transform .9s var(--ease)}.rv.in{opacity:1;transform:none}
+@media(max-width:820px){header{grid-template-columns:auto 1fr;gap:1rem}.mark{order:-1;height:44px}nav{gap:1rem;font-size:.62rem}nav.l{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01s!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header id="hd">
+  <nav class="l"><a href="#home">Home</a><a href="#anatomy">Anatomy</a><a href="#menu">Menu</a></nav>
+  <a href="#home" aria-label="Chautari home"><img class="mark" src="logo.png" alt="Chautari banyan tree emblem"></a>
+  <nav class="r"><a href="#about">About</a><a href="#visit">Visit</a></nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="frame"></div>
+  <video src="intro.mp4" poster="hero-logo.png" autoplay muted playsinline preload="auto" aria-hidden="true"></video>
+  <div class="tag">
+    <h1>What's really on your plate?</h1>
+    <p>The anatomy of 6 dishes.</p>
+    <a class="cta" href="#anatomy">Take a look inside</a>
+  </div>
+</section>
+
+<section class="anat" id="anatomy" aria-label="Anatomy of six dishes">
+  <div class="handle">@chautari.foods</div>
+  <div class="card" id="card" aria-live="polite"><h2 id="cName"></h2><div class="pr" id="cPrice"></div></div>
+  <div class="stage" id="stage">
+    <div class="plate"><img id="img" alt=""></div>
+    <svg viewBox="0 0 100 100" preserveAspectRatio="none" id="lines" aria-hidden="true"></svg>
+    <div id="cos"></div>
+  </div>
+  <div class="count" id="count"></div>
+  <div class="player">
+    <img class="emb" src="logo.png" alt="">
+    <h3>CHAUTARI MENU</h3>
+    <div class="ctl">
+      <button id="prev" aria-label="Previous dish"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M11 6v12L2 12zM22 6v12l-9-6z"/></svg></button>
+      <button id="pp" aria-label="Pause"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" id="ppi"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+      <button id="next" aria-label="Next dish"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M13 6v12l9-6zM2 6v12l9-6z"/></svg></button>
+    </div>
+    <div class="bar" id="bar"><i></i></div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="rv"><div class="eyebrow" style="text-align:center">The full table</div><h2>Our Menu</h2></div>
+  <div class="chips" id="chips"></div>
+  <div class="grid" id="grid"></div>
+  <div class="lists rv" id="lists"></div>
+  <p class="note" id="note"></p>
+</section>
+
+<section class="about" id="about">
+  <div class="rv">
+    <h2>Under the Banyan</h2><div class="rule"></div>
+    <p>A <em>chautari</em> is the stone resting place built beneath a banyan tree in Nepali villages — where travellers pause, neighbours talk, and strangers become company. Our kitchen carries that spirit: the flavours of the hills, reimagined with a fusion hand, served to be shared.</p>
+  </div>
+</section>
+
+<section class="end" id="visit">
+  <div class="rv">
+    <img src="logo.png" alt="Chautari"><div class="small">Nepali Fusion Kitchen</div>
+    <h2>Now you know.<em>Come taste it.</em></h2>
+    <address id="addr"></address>
+    <div class="hrs" id="hrs"></div>
+    <div class="svc" id="svc"></div>
+    <a class="pill" id="order" href="https://www.ubereats.com/" target="_blank" rel="noopener"></a>
+    <div class="ph" id="ph"></div>
+  </div>
+</section>
+<footer><span>© <span id="yr"></span> Chautari · Nepali Fusion Kitchen</span><span>@chautari.foods</span></footer>
+
+<script src="menu.js"></script>
+<script>
+const $ = s => document.querySelector(s), M = window.MENU, I = M.info;
+const money = n => I.currency + Number(n).toFixed(2).replace(/\.00$/, '');
+const img = d => d.image.replace(/^\//, '');
+const byId = Object.fromEntries(M.dishes.map(d => [d.id, d]));
+const prices = (d, el) => {
+  el.replaceChildren();
+  const vs = d.variants && d.variants.length ? d.variants : null;
+  if (!vs) return void (el.textContent = money(d.price));
+  vs.forEach((v, i) => { if (i) { const s = document.createElement('i'); s.textContent = '·'; el.append(s); }
+    const b = document.createElement('b'); b.textContent = v.label.toUpperCase() + ' '; el.append(b, money(v.price)); });
+};
+
+// ---- anatomy player. co: [title, sub, side, labelY%, dotX%, dotY%] ----
+const TOUR = [
+  { id: 'd1',  sub: 'Chicken or pork', co: [['Hand-pleated','wrapper','L',30,30,38],['Tomato-timur','achar','R',46,58,52],['Chicken or pork','filling','L',66,40,62]] },
+  { id: 'd2',  sub: 'Chicken or pork', co: [['Hand-folded','momo','L',70,36,58],['Coriander','& sesame','R',36,60,42],['Warm jhol','broth','R',66,64,64]] },
+  { id: 'd11', sub: '2 pcs',           co: [['Soft','tortilla','L',34,32,46],['Fresh','coriander','R',32,66,40],['Chargrilled','choila','R',66,60,60]] },
+  { id: 'd7',  sub: '',                co: [['Spring','onion','R',32,64,38],['Cabbage','& carrot','R',50,60,52],['Red','capsicum','L',70,34,60]] },
+  { id: 'd12', sub: '',                co: [['Lime','& coriander','L',30,48,38],['Steamed','rice','L',52,34,52],['Goat curry','on the bone','R',68,66,62]] },
+  { id: 'd6',  sub: 'To share',        co: [['Steam','momo','L',28,34,40],['Fried','momo','L',46,36,54],['Chilli','momo','R',34,66,42],['Three','dips','R',54,56,52],['Kothey','pan-fried','L',70,40,66]] }
+];
+let at = 0, playing = !matchMedia('(prefers-reduced-motion:reduce)').matches, timer;
+const DUR = 5500;
+function show(i, instant) {
+  at = (i + TOUR.length) % TOUR.length;
+  const t = TOUR[at], d = byId[t.id], stage = $('#stage');
+  const paint = () => {
+    $('#cName').textContent = d.name;
+    const pr = $('#cPrice'); prices(d, pr);
+    if (t.sub) pr.prepend(document.createTextNode(t.sub.toUpperCase() + ' · '));
+    $('#img').src = img(d); $('#img').alt = d.name;
+    const lines = $('#lines'), cos = $('#cos'); lines.replaceChildren(); cos.replaceChildren();
+    t.co.forEach(([a, b, side, ly, dx, dy], k) => {
+      const e = document.createElement('div'); e.className = 'co ' + side; e.style.top = ly + '%';
+      const n = document.createElement('small'); n.textContent = '0' + (k + 1);
+      const em = document.createElement('em'); em.textContent = b;
+      e.append(n, a, em); cos.append(e);
+      lines.insertAdjacentHTML('beforeend', `<line x1="${side === 'L' ? 24 : 76}" y1="${ly}" x2="${dx}" y2="${dy}"/><circle cx="${dx}" cy="${dy}" r="1.1"/>`);
+    });
+    $('#count').textContent = `Anatomy · ${String(at + 1).padStart(2, '0')}/${String(TOUR.length).padStart(2, '0')}`;
+    stage.classList.remove('swap');
+  };
+  if (instant) paint(); else { stage.classList.add('swap'); setTimeout(paint, 420); }
+  restart();
+}
+function restart() {
+  clearTimeout(timer);
+  const bar = $('#bar'); bar.classList.remove('run'); void bar.offsetWidth;
+  if (playing && visible) { bar.style.setProperty('--dur', DUR + 'ms'); bar.classList.add('run'); timer = setTimeout(() => show(at + 1), DUR); }
+}
+function setPlay(p) {
+  playing = p; $('#pp').setAttribute('aria-label', p ? 'Pause' : 'Play');
+  $('#ppi').innerHTML = p ? '<path d="M6 4h4v16H6zM14 4h4v16h-4z"/>' : '<path d="M7 4v16l13-8z"/>'; restart();
+}
+let visible = false; // auto-advance only while the player is on screen
+$('#prev').onclick = () => show(at - 1); $('#next').onclick = () => show(at + 1); $('#pp').onclick = () => setPlay(!playing);
+addEventListener('keydown', e => { if (!visible) return; if (e.key === 'ArrowLeft') show(at - 1); if (e.key === 'ArrowRight') show(at + 1); });
+new IntersectionObserver(([e]) => { visible = e.isIntersecting; restart(); }, { threshold: .3 }).observe($('#anatomy'));
+setPlay(playing); show(0, true);
+
+// ---- full menu ----
+let cat = 'All';
+function grid() {
+  const g = $('#grid'); g.replaceChildren();
+  M.dishes.filter(d => d.available !== false && (cat === 'All' || d.category === cat)).forEach(d => {
+    const a = document.createElement('article'), im = document.createElement('img'), h = document.createElement('h3'),
+      ne = document.createElement('div'), pr = document.createElement('div'), p = document.createElement('p');
+    im.src = img(d); im.alt = d.name; im.loading = 'lazy'; h.textContent = d.name; ne.className = 'ne'; ne.lang = 'ne'; ne.textContent = d.nepali || '';
+    pr.className = 'price'; prices(d, pr); p.textContent = d.desc; a.append(im, h, ne, pr, p); g.append(a);
+  });
+}
+const chips = $('#chips');
+['All', ...new Set(M.dishes.map(d => d.category))].forEach(c => {
+  const b = document.createElement('button'); b.className = 'chip' + (c === cat ? ' on' : ''); b.textContent = c;
+  b.onclick = () => { cat = c; chips.querySelectorAll('.chip').forEach(x => x.classList.toggle('on', x === b)); grid(); };
+  chips.append(b);
+});
+grid();
+M.lists.forEach(l => {
+  const col = document.createElement('div'), h = document.createElement('h4'); h.textContent = l.title; col.append(h);
+  l.items.forEach(it => { const r = document.createElement('div'), n = document.createElement('span'), p = document.createElement('span');
+    n.textContent = it.name; p.textContent = money(it.price); r.append(n, p); col.append(r); });
+  $('#lists').append(col);
+});
+$('#note').textContent = I.note;
+
+// ---- end card ----
+$('#addr').textContent = I.address; $('#hrs').textContent = I.hours; $('#svc').textContent = I.services;
+$('#order').textContent = 'Order on ' + I.orderOn;
+$('#ph').textContent = I.phone + ' · @chautari.foods';
+$('#yr').textContent = new Date().getFullYear();
+
+let ly = 0; addEventListener('scroll', () => { const y = scrollY; $('#hd').classList.toggle('hide', y > ly && y > 200); ly = y; }, { passive: true });
+const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && e.target.classList.add('in')), { threshold: .15 });
+document.querySelectorAll('.rv').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
